@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1089655454455",
+    "project_id": "cybinix-test",
+    "storage_bucket": "cybinix-test.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1089655454455:android:bd9e49be5f0920da1431f2",
+        "android_client_info": {
+          "package_name": "com.example.cybnix_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAsdMvMgLcooyGa9Lzm3qy_7TkKCfNJzU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
